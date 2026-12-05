@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floating_favs_root"
+    android:layout_width="260dp"
+    android:layout_height="280dp"
+    android:orientation="vertical"
+    android:background="@drawable/bg_floating_card"
+    android:padding="12dp"
+    android:elevation="14dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Favoritos Salvos"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="13sp" />
+
+        <ImageButton
+            android:id="@+id/btn_close_favs"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_close"
+            android:tint="#FFFFFF" />
+    </RelativeLayout>
+
+    <ListView
+        android:id="@+id/list_quick_favs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#20FFFFFF"
+        android:dividerHeight="1dp" />
+
+    <TextView
+        android:id="@+id/txt_no_favs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nenhum favorito cadastrado."
+        android:textColor="#B0BEC5"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="30dp" />
+</LinearLayout>

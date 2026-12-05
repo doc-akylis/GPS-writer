@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tools_menu_root"
+    android:layout_width="290dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_floating_card"
+    android:padding="14dp"
+    android:elevation="12dp">
+
+    <!-- Header com Status e Botão Minimizar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/tools_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fake GPS Ativo"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tools_coords"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tools_title"
+            android:text="0.00000, 0.00000"
+            android:textColor="#B0BEC5"
+            android:textSize="11sp" />
+
+        <ImageButton
+            android:id="@+id/btn_minimize"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentEnd="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_close"
+            android:tint="#FFFFFF" />
+    </RelativeLayout>
+
+    <!-- Botão de Pânico / Kill Switch Imediato -->
+    <Button
+        android:id="@+id/btn_kill_switch"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:backgroundTint="#D32F2F"
+        android:text="DESLIGAR FAKE GPS"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Ações: Alternar Joystick e Favoritos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btn_toggle_joystick"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="36dp"
+            android:backgroundTint="#00897B"
+            android:text="Joystick"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_quick_favorites"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="36dp"
+            android:backgroundTint="#F57C00"
+            android:text="Favoritos"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Velocidade de Movimento:"
+        android:textColor="#90A4AE"
+        android:textSize="11sp"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Seletor de Velocidades -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_speed_walk"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:padding="0dp"
+            android:text="1.2 m/s"
+            android:textSize="10sp"
+            android:backgroundTint="#37474F" />
+
+        <Button
+            android:id="@+id/btn_speed_run"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:padding="0dp"
+            android:text="3.6 m/s"
+            android:textSize="10sp"
+            android:backgroundTint="#37474F"
+            android:layout_marginStart="2dp" />
+
+        <Button
+            android:id="@+id/btn_speed_bike"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:padding="0dp"
+            android:text="9 m/s"
+            android:textSize="10sp"
+            android:backgroundTint="#37474F"
+            android:layout_marginStart="2dp" />
+
+        <Button
+            android:id="@+id/btn_speed_car"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:padding="0dp"
+            android:text="15 m/s"
+            android:textSize="10sp"
+            android:backgroundTint="#37474F"
+            android:layout_marginStart="2dp" />
+    </LinearLayout>
+</LinearLayout>

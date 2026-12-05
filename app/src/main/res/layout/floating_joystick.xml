@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floating_joystick_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_floating_card"
+    android:padding="8dp"
+    android:gravity="center_horizontal"
+    android:elevation="10dp">
+
+    <!-- Header do Joystick com botão Fechar -->
+    <RelativeLayout
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/joystick_speed_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1.2 m/s"
+            android:textColor="#4DB6AC"
+            android:textStyle="bold"
+            android:textSize="11sp"
+            android:layout_centerVertical="true" />
+
+        <ImageButton
+            android:id="@+id/btn_close_joystick"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_close"
+            android:tint="#B0BEC5" />
+    </RelativeLayout>
+
+    <!-- Pad do Joystick Analógico -->
+    <com.zcshou.joystick.RockerView
+        android:id="@+id/overlay_rocker"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+</LinearLayout>

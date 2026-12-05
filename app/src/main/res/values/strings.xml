@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Fake GPS Pro</string>
+    <string name="app_settings">Configurações</string>
+    <string name="app_history">Histórico</string>
+    <string name="app_favorites">Favoritos</string>
+    <string name="app_author">Akylis</string>
+    <string name="app_email">contato@fakegps.app</string>
+    <string name="app_statement">Uso exclusivo para testes e desenvolvimento.</string>
+    <string name="app_service_tips">Serviço de localização ativa</string>
+    <string name="app_agreement">Termos de Uso</string>
+    <string name="app_agreement_content">Este aplicativo foi desenvolvido para fins de testes de geolocalização e desenvolvimento. O usuário é o único responsável pelo uso ético do aplicativo.</string>
+    <string name="app_privacy">Política de Privacidade</string>
+    <string name="app_privacy_content">Este aplicativo não coleta, compartilha nem armazena quaisquer dados pessoais ou de localização em servidores externos. Todos os dados permanecem estritamente no seu dispositivo.</string>
+    <string name="app_agreement_privacy">Li e aceito os Termos e Privacidade</string>
+    <string name="app_error_agreement">Você precisa aceitar os termos para continuar.</string>
+    <string name="app_error_read">Por favor, leia os termos e política.</string>
+    <string name="app_error_gps">GPS indisponível. Verifique as configurações de localização.</string>
+    <string name="app_error_network">Sem conexão com a internet.</string>
+    <string name="app_error_permission">Permissões necessárias não foram concedidas.</string>
+    <string name="app_error_input">Entrada inválida. Verifique os dados.</string>
+    <string name="app_error_input_null">O campo não pode estar vazio.</string>
+    <string name="app_error_search">Local não encontrado.</string>
+    <string name="app_error_location">Selecione uma localização no mapa primeiro.</string>
+    <string name="app_error_dev">Habilite as Opções do Desenvolvedor e selecione este app em Aplicativo de Localização Fictícia.</string>
+    <string name="app_error_param">Parâmetro inválido.</string>
+    <string name="app_error_protocol">Aceite os termos para prosseguir.</string>
+    <string name="app_error_username">Nome de usuário inválido.</string>
+    <string name="app_error_code">Código inválido.</string>
+    <string name="app_error_longitude">Longitude inválida (-180.0 a 180.0).</string>
+    <string name="app_error_latitude">Latitude inválida (-90.0 a 90.0).</string>
+    <string name="app_search_null">Nenhum resultado encontrado.</string>
+    <string name="app_search_tips">Buscar endereço ou coordenadas...</string>
+    <string name="app_location_ok">Localização aplicada com sucesso!</string>
+    <string name="app_location_copy">Coordenadas copiadas!</string>
+    <string name="app_location_save">Localização salva!</string>
+
+    <!-- Boas-vindas -->
+    <string name="welcome_btn_txt">Entrar no Aplicativo</string>
+    <string name="app_btn_agree">Aceitar e Continuar</string>
+    <string name="app_btn_disagree">Recusar</string>
+
+    <!-- Configurações -->
+    <string name="setting_group_move">Velocidade e Movimentação</string>
+    <string name="setting_current_value">"Valor atual: "</string>
+    <string name="setting_joystick">Tipo de Joystick</string>
+    <string name="setting_joystick_tips">Efetivo após reabrir o joystick</string>
+    <string name="setting_walk">Velocidade a Pé (m/s)</string>
+    <string name="setting_walk_default">1.2</string>
+    <string name="setting_run">Velocidade de Corrida (m/s)</string>
+    <string name="setting_run_default">3.6</string>
+    <string name="setting_bike">Velocidade de Bicicleta/Carro (m/s)</string>
+    <string name="setting_bike_default">9.0</string>
+    <string name="setting_altitude">Altitude Padrão (metros)</string>
+    <string name="setting_altitude_default">55.0</string>
+    <string name="setting_location">Configurações de Anti-Detecção</string>
+    <string name="setting_random_offset">Jitter / Ruído de Satélite Realista</string>
+    <string name="setting_random_offset_summary">Aplica micro-oscilações naturais de satélite (0.5m-1.5m) para evitar detecção de coordenada estática</string>
+    <string name="setting_random_offset_default">1.0</string>
+    <string name="setting_lat_max_offset">Desvio Máximo de Lat (metros)</string>
+    <string name="setting_lon_max_offset">Desvio Máximo de Long (metros)</string>
+    <string name="setting_group_log">Registros e Histórico</string>
+    <string name="setting_log_off">Desativar Logs</string>
+    <string name="setting_pos_history">Validade do Histórico (dias)</string>
+    <string name="setting_group_about">Sobre</string>
+    <string name="setting_version">Versão</string>
+    <string name="setting_author">Desenvolvedor</string>
+    <string name="setting_group_sys">Sistema</string>
+
+    <!-- Histórico e Favoritos -->
+    <string name="history_expiration">7</string>
+    <string name="history_location_default_name">Ponto Marcado</string>
+    <string name="history_idle">Nenhum histórico recente.</string>
+    <string name="history_delete_ok">Registro excluído com sucesso!</string>
+    <string name="history_delete_error">Erro ao excluir registro.</string>
+    <string name="history_error_location">Falha na localização.</string>
+    <string name="history_error_search">Nenhum resultado de busca.</string>
+
+    <!-- Notificação e Overlay Discreto -->
+    <string name="note_show">Mostrar Bolha</string>
+    <string name="note_hide">Ocultar Bolha</string>
+    <string name="note_kill">Desligar Fake GPS</string>
+    <string name="note_camouflaged_title">Serviço do Sistema</string>
+    <string name="note_camouflaged_desc">Otimização de localização ativa</string>
+
+    <!-- Bolha e Menu Flutuante -->
+    <string name="bubble_kill">Desligar Imediato</string>
+    <string name="bubble_joystick">Alternar Joystick</string>
+    <string name="bubble_favs">Favoritos Rápidos</string>
+    <string name="bubble_speeds">Velocidade</string>
+    <string name="bubble_collapse">Recolher</string>
+
+    <string name="joystick_map_tips">Selecione um ponto no mapa</string>
+    <string name="joystick_history_tips">Histórico de locais</string>
+    <string name="joystick_history">Histórico</string>
+    <string name="joystick_map">Mapa</string>
+    <string name="joystick_move">Mover</string>
+    <string name="joystick_walk">A Pé</string>
+    <string name="joystick_run">Corrida</string>
+    <string name="joystick_bike">Bicicleta</string>
+
+    <string name="btn_start_fake">INICIAR FAKE GPS</string>
+    <string name="btn_stop_fake">DESLIGAR FAKE GPS</string>
+    <string name="btn_favorite_current">FAVORITAR ESTE LOCAL</string>
+    <string name="title_favorites">Locais Favoritos</string>
+    <string name="empty_favorites">Você ainda não tem favoritos salvos. Clique no ícone de estrela no mapa para salvar locais!</string>
+
+    <!-- Menu Lateral -->
+    <string name="nav_menu_history">Histórico de Locais</string>
+    <string name="nav_menu_settings">Configurações</string>
+    <string name="nav_menu_dev">Opções do Desenvolvedor</string>
+    <string name="nav_menu_more">Mais Opções</string>
+    <string name="nav_menu_upgrade">Atualizações</string>
+    <string name="nav_menu_feedback">Feedback</string>
+    <string name="nav_menu_contact">Contato</string>
+
+    <!-- Strings auxiliares de diálogos e layouts legados -->
+    <string name="label_longitude">Longitude:</string>
+    <string name="label_latitude">Latitude:</string>
+    <string name="input_position_baidu">Coordenadas</string>
+    <string name="input_position_gps">GPS</string>
+    <string name="input_position_cancel">Cancelar</string>
+    <string name="input_position_ok">Confirmar</string>
+
+    <string name="nav_user_name">Fake GPS Pro</string>
+    <string name="nav_user_limit_info">Versão Livre / Open Source</string>
+
+    <string name="register_title">Registro</string>
+    <string name="register_user_name">Usuário:</string>
+    <string name="register_limit">Ilimitado</string>
+    <string name="register_tips">Dica</string>
+    <string name="register_response">Resposta</string>
+    <string name="register_check">Verificar</string>
+    <string name="register_cancel">Cancelar</string>
+    <string name="register_ok">OK</string>
+
+    <string name="update_title">Atualizações</string>
+    <string name="update_time">Data:</string>
+    <string name="update_commit">Detalhes:</string>
+    <string name="update_ignore">Ignorar</string>
+    <string name="update_download">Baixar</string>
+</resources>
